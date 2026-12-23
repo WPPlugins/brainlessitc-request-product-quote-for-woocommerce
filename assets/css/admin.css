@@ -1,0 +1,194 @@
+/* BrainlessITC Request Product Quote — admin styles. */
+
+.blraq-status {
+	display: inline-flex;
+	align-items: center;
+	padding: 0 0.75em;
+	border-radius: 4px;
+	background: #e5e5e5;
+	color: #454545;
+	font-size: 12px;
+	line-height: 2.2;
+	white-space: nowrap;
+}
+
+.blraq-color--blue { background: #dbeafe; color: #1e40af; }
+.blraq-color--orange { background: #fdecc8; color: #8a4b00; }
+.blraq-color--purple { background: #ede4fb; color: #5b2a9a; }
+.blraq-color--green { background: #c6e1c6; color: #2c5e2e; }
+.blraq-color--red { background: #f8d7da; color: #8a1f28; }
+.blraq-color--gray { background: #e5e5e5; color: #454545; }
+.blraq-color--teal { background: #cdeee9; color: #0f5d52; }
+
+.blraq-quote-screen .wp-heading-inline + .blraq-status {
+	margin: 0 8px 0 4px;
+	vertical-align: 3px;
+}
+
+.blraq-wrap .column-status { width: 120px; }
+.blraq-wrap .column-date { width: 130px; }
+.blraq-wrap .column-total { width: 110px; }
+.blraq-wrap .column-items { width: 28%; }
+
+.blraq-box .inside {
+	margin-top: 0;
+}
+
+.blraq-box .blraq-quote-items {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.blraq-box .blraq-quote-items th,
+.blraq-box .blraq-quote-items td {
+	padding: 8px 10px;
+	border-bottom: 1px solid #f0f0f1;
+	text-align: left;
+	vertical-align: top;
+}
+
+.blraq-box .blraq-quote-items thead th {
+	border-bottom: 1px solid #c3c4c7;
+	font-weight: 600;
+}
+
+.blraq-box .blraq-quote-items tfoot th {
+	text-align: right;
+}
+
+.blraq-details th {
+	width: 30%;
+	font-weight: 600;
+}
+
+.blraq-actions-footer {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin: 12px -12px -12px;
+	padding: 10px 12px;
+	border-top: 1px solid #dcdcde;
+	background: #f6f7f7;
+}
+
+.blraq-actions-footer .submitdelete {
+	color: #b32d2e;
+}
+
+.blraq-info {
+	margin: 0;
+}
+
+.blraq-info li {
+	margin-bottom: 6px;
+}
+
+.blraq-notes {
+	margin: 12px 0 0;
+}
+
+.blraq-note {
+	margin-bottom: 12px;
+}
+
+.blraq-note__content {
+	position: relative;
+	padding: 8px 10px;
+	border-radius: 3px;
+	background: #f0f0f1;
+	word-wrap: break-word;
+}
+
+.blraq-note__content p {
+	margin: 0 0 0.5em;
+}
+
+.blraq-note__content p:last-child {
+	margin-bottom: 0;
+}
+
+.blraq-note--customer .blraq-note__content { background: #e7f0f9; }
+.blraq-note--incoming .blraq-note__content { background: #eaf6ea; }
+.blraq-note--system .blraq-note__content { background: #f6f7f7; color: #50575e; }
+
+.blraq-note__meta {
+	margin: 4px 0 0;
+	color: #787c82;
+	font-size: 12px;
+}
+
+.blraq-note__meta .blraq-delete-note {
+	color: #b32d2e;
+}
+
+.blraq-note--empty {
+	color: #787c82;
+}
+
+/* Settings */
+.blraq-settings-layout {
+	display: flex;
+	align-items: flex-start;
+	gap: 24px;
+}
+
+.blraq-settings-form {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.blraq-upsell {
+	flex: 0 0 260px;
+	margin-top: 20px;
+	padding: 16px 20px;
+	border: 1px solid #c3c4c7;
+	border-top: 3px solid #1a7f37;
+	background: #fff;
+}
+
+.blraq-upsell h2 {
+	margin-top: 0;
+}
+
+.blraq-upsell ul {
+	margin: 0 0 16px;
+	padding-left: 18px;
+	list-style: disc;
+}
+
+.blraq-section h2 {
+	margin-top: 24px;
+	padding-top: 8px;
+	border-top: 1px solid #dcdcde;
+}
+
+.blraq-section:first-child h2 {
+	border-top: 0;
+}
+
+.blraq-row--custom > td {
+	padding-left: 0;
+}
+
+.blraq-form-fields-table {
+	max-width: 900px;
+}
+
+.blraq-center {
+	text-align: center !important;
+}
+
+.nav-tab .dashicons-external {
+	font-size: 14px;
+	line-height: 1.6;
+}
+
+@media (max-width: 960px) {
+	.blraq-settings-layout {
+		flex-direction: column;
+	}
+
+	.blraq-upsell {
+		flex-basis: auto;
+	}
+}

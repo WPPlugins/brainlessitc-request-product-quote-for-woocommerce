@@ -1,0 +1,17 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "brainlessitc-request-product-quote-for-woocommerce/quote",
+	"title": "Request a Quote",
+	"category": "woocommerce",
+	"icon": "clipboard",
+	"description": "Shows the customer's quote list and the quote request form.",
+	"keywords": [ "quote", "request", "woocommerce" ],
+	"textdomain": "brainlessitc-request-product-quote-for-woocommerce",
+	"supports": {
+		"html": false,
+		"multiple": false,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "blraq-blocks-editor"
+}

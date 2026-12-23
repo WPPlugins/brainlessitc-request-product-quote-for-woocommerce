@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "brainlessitc-request-product-quote-for-woocommerce/quote-link",
+	"title": "Quote List Link",
+	"category": "woocommerce",
+	"icon": "clipboard",
+	"description": "A link to the quote page with the number of products in the quote list.",
+	"keywords": [ "quote", "mini", "header" ],
+	"textdomain": "brainlessitc-request-product-quote-for-woocommerce",
+	"attributes": {
+		"label": { "type": "string", "default": "" },
+		"showCount": { "type": "boolean", "default": true }
+	},
+	"supports": {
+		"html": false,
+		"typography": { "fontSize": true },
+		"color": { "text": true, "link": true }
+	},
+	"editorScript": "blraq-blocks-editor"
+}

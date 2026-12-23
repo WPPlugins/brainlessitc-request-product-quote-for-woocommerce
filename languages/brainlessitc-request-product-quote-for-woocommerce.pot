@@ -1,0 +1,1221 @@
+# Copyright (C) 2026 BrainlessITC
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: BrainlessITC Request Product Quote for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://brainlessitc.github.io/wpplugins/\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-10-03 09:26:10+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Domain: brainlessitc-request-product-quote-for-woocommerce\n"
+
+#: assets/js/blocks.js:26 src/Admin/ProductFields.php:48
+msgid "Request a Quote"
+msgstr ""
+
+#: assets/js/blocks.js:27
+msgid "The customer’s quote list and the request form are displayed here on the storefront."
+msgstr ""
+
+#: assets/js/blocks.js:48 src/Admin/Admin.php:147 src/Admin/Admin.php:298
+msgid "Settings"
+msgstr ""
+
+#: assets/js/blocks.js:50 src/Admin/FormFieldsSetting.php:33 src/Admin/FormFieldsSetting.php:51
+msgid "Label"
+msgstr ""
+
+#: assets/js/blocks.js:52 src/Admin/QuotesListTable.php:57 src/Blocks.php:72 src/Frontend/QuotePage.php:507
+msgid "Quote"
+msgstr ""
+
+#: assets/js/blocks.js:58
+msgid "Show item count"
+msgstr ""
+
+#: blocks/quote/block.json
+msgctxt "block title"
+msgid "Request a Quote"
+msgstr ""
+
+#: blocks/quote/block.json
+msgctxt "block description"
+msgid "Shows the customer's quote list and the quote request form."
+msgstr ""
+
+#: blocks/quote/block.json blocks/quote-link/block.json
+msgctxt "block keyword"
+msgid "quote"
+msgstr ""
+
+#: blocks/quote/block.json
+msgctxt "block keyword"
+msgid "request"
+msgstr ""
+
+#: blocks/quote/block.json
+msgctxt "block keyword"
+msgid "woocommerce"
+msgstr ""
+
+#: blocks/quote-link/block.json
+msgctxt "block title"
+msgid "Quote List Link"
+msgstr ""
+
+#: blocks/quote-link/block.json
+msgctxt "block description"
+msgid "A link to the quote page with the number of products in the quote list."
+msgstr ""
+
+#: blocks/quote-link/block.json
+msgctxt "block keyword"
+msgid "mini"
+msgstr ""
+
+#: blocks/quote-link/block.json
+msgctxt "block keyword"
+msgid "header"
+msgstr ""
+
+#. translators: 1: required PHP version, 2: current PHP version.
+#: brainlessitc-request-product-quote-for-woocommerce.php:43
+#, php-format
+msgid "BrainlessITC Request Product Quote requires PHP %1$s or newer. You are running PHP %2$s."
+msgstr ""
+
+#: src/Admin/Admin.php:117 src/Admin/Admin.php:128 src/Admin/Admin.php:223
+msgid "Quote Requests"
+msgstr ""
+
+#: src/Admin/Admin.php:118
+msgid "Quotes"
+msgstr ""
+
+#: src/Admin/Admin.php:129
+msgid "All Quotes"
+msgstr ""
+
+#: src/Admin/Admin.php:146 src/Admin/SettingsPage.php:84
+msgid "Quote Settings"
+msgstr ""
+
+#: src/Admin/Admin.php:211 src/Admin/QuoteScreen.php:363 src/Admin/QuoteScreen.php:443 src/Admin/QuoteScreen.php:458 src/Admin/QuotesListTable.php:161
+msgid "You do not have permission to manage quotes."
+msgstr ""
+
+#: src/Admin/Admin.php:239
+msgid "Search quotes"
+msgstr ""
+
+#: src/Admin/Admin.php:284
+msgid "Delete this quote permanently? This cannot be undone."
+msgstr ""
+
+#: src/Admin/Admin.php:285
+msgid "Delete this note?"
+msgstr ""
+
+#: src/Admin/Admin.php:286
+msgid "Delete the selected quotes permanently? This cannot be undone."
+msgstr ""
+
+#: src/Admin/Admin.php:301
+msgid "Get Pro"
+msgstr ""
+
+#: src/Admin/Admin.php:315
+msgid "Docs"
+msgstr ""
+
+#: src/Admin/Admin.php:316
+msgid "Support"
+msgstr ""
+
+#: src/Admin/Admin.php:349
+msgid "Quote updated."
+msgstr ""
+
+#: src/Admin/Admin.php:350
+msgid "Reply sent to the customer."
+msgstr ""
+
+#: src/Admin/Admin.php:351
+msgid "The reply was saved as a note, but the email could not be sent. Check that the \"Quote reply\" email is enabled in WooCommerce > Settings > Emails."
+msgstr ""
+
+#: src/Admin/Admin.php:352
+msgid "Quote deleted."
+msgstr ""
+
+#: src/Admin/Admin.php:353
+msgid "Quotes updated."
+msgstr ""
+
+#: src/Admin/Admin.php:354
+msgid "Settings saved."
+msgstr ""
+
+#: src/Admin/Admin.php:355
+msgid "Note deleted."
+msgstr ""
+
+#. translators: %s: settings link.
+#: src/Admin/Admin.php:378
+#, php-format
+msgid "Customers need a published quote page. Please select one in %s."
+msgstr ""
+
+#. translators: %s: settings link.
+#: src/Admin/Admin.php:379
+msgid "Quote settings"
+msgstr ""
+
+#: src/Admin/FormFieldsSetting.php:32
+msgid "Field"
+msgstr ""
+
+#: src/Admin/FormFieldsSetting.php:34
+msgid "Enabled"
+msgstr ""
+
+#: src/Admin/FormFieldsSetting.php:35
+msgid "Required"
+msgstr ""
+
+#. translators: %s: field name.
+#: src/Admin/FormFieldsSetting.php:56
+#, php-format
+msgid "Enable %s"
+msgstr ""
+
+#. translators: %s: field name.
+#: src/Admin/FormFieldsSetting.php:60
+#, php-format
+msgid "Require %s"
+msgstr ""
+
+#: src/Admin/FormFieldsSetting.php:67
+msgid "The email address is always enabled and required. Leave a label empty to use the default text (translatable)."
+msgstr ""
+
+#: src/Admin/ProductFields.php:65 src/Admin/ProductFields.php:76 src/Frontend/Form.php:366 src/Frontend/Form.php:481
+msgid "Yes"
+msgstr ""
+
+#: src/Admin/ProductFields.php:66 src/Admin/ProductFields.php:76 src/Frontend/Form.php:481
+msgid "No"
+msgstr ""
+
+#: src/Admin/ProductFields.php:83
+msgid "Allow quote requests"
+msgstr ""
+
+#. translators: %s: Yes/No.
+#: src/Admin/ProductFields.php:85 src/Admin/ProductFields.php:95 src/Admin/ProductFields.php:105
+#, php-format
+msgid "Use global setting (%s)"
+msgstr ""
+
+#. translators: %s: Yes/No.
+#: src/Admin/ProductFields.php:87
+msgid "Show the \"Add to quote\" button for this product."
+msgstr ""
+
+#: src/Admin/ProductFields.php:93
+msgid "Hide price"
+msgstr ""
+
+#. translators: %s: Yes/No.
+#: src/Admin/ProductFields.php:97
+msgid "Hide the price of this product on the storefront."
+msgstr ""
+
+#: src/Admin/ProductFields.php:103 src/Settings.php:252
+msgid "Hide Add to cart"
+msgstr ""
+
+#. translators: %s: Yes/No.
+#: src/Admin/ProductFields.php:107
+msgid "Make this product quote-only: it cannot be added to the cart."
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:78 src/Admin/QuoteScreen.php:367
+msgid "This quote does not exist or has been deleted."
+msgstr ""
+
+#. translators: %s: quote number.
+#: src/Admin/QuoteScreen.php:98
+#, php-format
+msgid "Quote #%s"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:102
+msgid "Back to quotes"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:141
+msgid "Requested products"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:154
+msgid "Prices are the catalog prices at the time of the request."
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:168 templates/emails/quote-details.php:30
+msgid "Customer details"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:202
+msgid "Reply to customer"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:205 src/Emails/AbstractQuoteEmail.php:82 src/Frontend/Form.php:93
+msgid "Message"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:206
+msgid "Write your reply. It will be emailed to the customer together with the list of requested products."
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:211
+msgid "Set status to \"Replied\""
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:215
+msgid "Send reply"
+msgstr ""
+
+#. translators: %s: email address.
+#: src/Admin/QuoteScreen.php:220
+#, php-format
+msgid "Sent to %s"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:243
+msgid "Quote actions"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:246 src/Admin/QuotesListTable.php:61 src/Privacy.php:106
+msgid "Status"
+msgstr ""
+
+#. translators: %s: status label.
+#: src/Admin/QuoteScreen.php:262 src/Admin/QuotesListTable.php:147 src/Admin/QuotesListTable.php:259
+msgid "Delete permanently"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:263
+msgid "Update"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:269
+msgid "Quote information"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:273
+msgid "Requested:"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:275
+msgid "Customer:"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:280
+msgid "Guest"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:286
+msgid "Order:"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:291
+msgid "IP address:"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:293
+msgid "Source:"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:293
+msgid "Created by admin"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:293
+msgid "Storefront"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:316
+msgid "Notes"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:319 src/Admin/QuoteScreen.php:322
+msgid "Add note"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:320
+msgid "Private note (not visible to the customer)"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:325
+msgid "There are no notes yet."
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:332
+msgid "Sent to customer"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:333
+msgid "System"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:334
+msgid "Private"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:335
+msgid "From customer"
+msgstr ""
+
+#: src/Admin/QuoteScreen.php:345
+msgid "Delete"
+msgstr ""
+
+#: src/Admin/QuotesListTable.php:58
+msgid "Email"
+msgstr ""
+
+#: src/Admin/QuotesListTable.php:59 src/Privacy.php:110
+msgid "Products"
+msgstr ""
+
+#: src/Admin/QuotesListTable.php:60
+msgid "Est. total"
+msgstr ""
+
+#: src/Admin/QuotesListTable.php:62 src/Privacy.php:102
+msgid "Date"
+msgstr ""
+
+#: src/Admin/QuotesListTable.php:111
+msgid "All"
+msgstr ""
+
+#. translators: %s: status label.
+#: src/Admin/QuotesListTable.php:145
+#, php-format
+msgid "Change status to %s"
+msgstr ""
+
+#: src/Admin/QuotesListTable.php:222
+msgid "No quote requests found."
+msgstr ""
+
+#. translators: %s: quote number.
+#: src/Admin/QuotesListTable.php:236
+#, php-format
+msgid "Select quote #%s"
+msgstr ""
+
+#: src/Admin/QuotesListTable.php:258
+msgid "View"
+msgstr ""
+
+#. translators: %d: number of more products.
+#: src/Admin/QuotesListTable.php:297
+#, php-format
+msgid "+ %d more"
+msgid_plural "+ %d more"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: human time diff.
+#: src/Admin/QuotesListTable.php:336
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:77 src/Admin/SettingsPage.php:254
+msgid "You do not have permission to manage quote settings."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:85
+msgid "Settings sections"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:89
+msgid "Emails"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:121
+msgid "Save changes"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:126
+msgid "Pro features"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:127
+msgid "Do more with Pro"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:129
+msgid "Send priced proposals with discounts and shipping"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:130
+msgid "Customers accept online and pay — quote becomes an order"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:131
+msgid "PDF quotes attached to emails"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:132
+msgid "Rules by user role, category and stock status"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:133
+msgid "Form builder with file uploads"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:134
+msgid "Quotes in My Account, expiry & reminders"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:136
+msgid "See Pro features"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:257
+msgid "Unknown settings section."
+msgstr ""
+
+#: src/Basket.php:175 src/Basket.php:186
+msgid "This product does not exist."
+msgstr ""
+
+#: src/Basket.php:203
+msgid "This product cannot be added to a quote."
+msgstr ""
+
+#: src/Basket.php:208
+msgid "Please enter a valid quantity."
+msgstr ""
+
+#: src/Basket.php:286 src/Basket.php:294
+msgid "Please choose product options before adding to the quote."
+msgstr ""
+
+#: src/Basket.php:300 src/Basket.php:303
+msgid "Invalid product option selected."
+msgstr ""
+
+#: src/Basket.php:378
+msgid "This item is no longer in your quote."
+msgstr ""
+
+#: src/Blocks.php:60
+msgid "The quote list and request form will be displayed here."
+msgstr ""
+
+#: src/Emails/AbstractQuoteEmail.php:78 src/Frontend/Form.php:52
+msgid "First name"
+msgstr ""
+
+#: src/Emails/AbstractQuoteEmail.php:79 src/Frontend/Form.php:60
+msgid "Last name"
+msgstr ""
+
+#: src/Emails/AbstractQuoteEmail.php:80 src/Frontend/Form.php:68
+msgid "Email address"
+msgstr ""
+
+#: src/Emails/AbstractQuoteEmail.php:81 src/Frontend/Form.php:85
+msgid "Company"
+msgstr ""
+
+#: src/Emails/AbstractQuoteEmail.php:82
+msgid "Please quote 50 units with delivery next month."
+msgstr ""
+
+#: src/Emails/AbstractQuoteEmail.php:89
+msgid "Sample product"
+msgstr ""
+
+#: src/Emails/AbstractQuoteEmail.php:95
+msgid "Sample variable product"
+msgstr ""
+
+#: src/Emails/AbstractQuoteEmail.php:110
+#, php-format
+msgid "Thanks for your request! We can offer a 10% discount for this quantity and deliver within 5 working days."
+msgstr ""
+
+#: src/Emails/AdminNewQuote.php:22
+msgid "New quote request"
+msgstr ""
+
+#: src/Emails/AdminNewQuote.php:23
+msgid "Sent to the store when a customer submits a quote request."
+msgstr ""
+
+#: src/Emails/AdminNewQuote.php:41
+msgid "[{site_title}]: New quote request #{quote_number} from {customer_name}"
+msgstr ""
+
+#: src/Emails/AdminNewQuote.php:50
+msgid "New quote request #{quote_number}"
+msgstr ""
+
+#: src/Emails/AdminNewQuote.php:59
+msgid "Reply from the quote screen in your dashboard, or simply reply to this email."
+msgstr ""
+
+#: src/Emails/AdminNewQuote.php:85
+msgid "Recipient(s)"
+msgstr ""
+
+#. translators: %s: admin email.
+#: src/Emails/AdminNewQuote.php:88
+#, php-format
+msgid "Enter recipients (comma separated) for this email. Defaults to %s."
+msgstr ""
+
+#: src/Emails/CustomerQuoteReceived.php:23
+msgid "Quote request received"
+msgstr ""
+
+#: src/Emails/CustomerQuoteReceived.php:24
+msgid "Confirmation sent to customers after they submit a quote request."
+msgstr ""
+
+#: src/Emails/CustomerQuoteReceived.php:40
+msgid "We received your quote request #{quote_number}"
+msgstr ""
+
+#: src/Emails/CustomerQuoteReceived.php:49
+msgid "Thanks for your quote request"
+msgstr ""
+
+#: src/Emails/CustomerQuoteReceived.php:58
+msgid "We will review your request and get back to you shortly."
+msgstr ""
+
+#: src/Emails/CustomerQuoteReply.php:23
+msgid "Quote reply"
+msgstr ""
+
+#: src/Emails/CustomerQuoteReply.php:24
+msgid "Sent to the customer when you reply to a quote request from the quote screen."
+msgstr ""
+
+#: src/Emails/CustomerQuoteReply.php:39
+msgid "Re: your quote request #{quote_number}"
+msgstr ""
+
+#: src/Emails/CustomerQuoteReply.php:48
+msgid "About your quote request"
+msgstr ""
+
+#: src/Emails/CustomerQuoteReply.php:57
+msgid "Reply to this email if you have any questions."
+msgstr ""
+
+#: src/Emails/Emails.php:33 src/Privacy.php:54 src/Privacy.php:68 src/Privacy.php:128
+msgid "Quote requests"
+msgstr ""
+
+#: src/Frontend/Ajax.php:69 src/Frontend/Ajax.php:116
+msgid "Your session has expired. Please reload the page."
+msgstr ""
+
+#: src/Frontend/Ajax.php:156 src/Frontend/QuotePage.php:187
+msgid "Item removed from your quote."
+msgstr ""
+
+#: src/Frontend/Assets.php:85
+msgid "Adding…"
+msgstr ""
+
+#: src/Frontend/Assets.php:86
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: src/Frontend/Assets.php:87
+msgid "Please select product options before adding this product to your quote."
+msgstr ""
+
+#: src/Frontend/Buttons.php:78 src/Settings.php:53
+msgid "Add to quote"
+msgstr ""
+
+#: src/Frontend/Buttons.php:219
+msgid "Read more"
+msgstr ""
+
+#. translators: %s: product name.
+#: src/Frontend/Buttons.php:273
+#, php-format
+msgid "Select options for “%s” to add it to your quote"
+msgstr ""
+
+#. translators: %s: product name.
+#: src/Frontend/Buttons.php:292
+#, php-format
+msgid "Add “%s” to your quote"
+msgstr ""
+
+#: src/Frontend/Form.php:77
+msgid "Phone"
+msgstr ""
+
+#: src/Frontend/Form.php:96
+msgid "Tell us about your requirements, delivery date, etc."
+msgstr ""
+
+#: src/Frontend/Form.php:232
+msgid "required"
+msgstr ""
+
+#: src/Frontend/Form.php:237
+msgid "Leave this field empty"
+msgstr ""
+
+#: src/Frontend/Form.php:256
+msgid "privacy policy"
+msgstr ""
+
+#: src/Frontend/Form.php:306
+msgid "Your request could not be sent. Please wait a few seconds and try again."
+msgstr ""
+
+#. translators: %s: field label.
+#: src/Frontend/Form.php:318 src/Frontend/Form.php:435
+#, php-format
+msgid "%s is not a valid email address."
+msgstr ""
+
+#. translators: %s: field label.
+#: src/Frontend/Form.php:327
+#, php-format
+msgid "%s is a required field."
+msgstr ""
+
+#: src/Frontend/Form.php:362
+msgid "Please accept the privacy policy to continue."
+msgstr ""
+
+#: src/Frontend/Form.php:365
+msgid "Privacy policy accepted"
+msgstr ""
+
+#. translators: %s: field label.
+#: src/Frontend/Form.php:441
+#, php-format
+msgid "%s is not a valid phone number."
+msgstr ""
+
+#. translators: %s: field label.
+#: src/Frontend/Form.php:447
+#, php-format
+msgid "%s must be a number."
+msgstr ""
+
+#. translators: %s: field label.
+#: src/Frontend/Form.php:454
+#, php-format
+msgid "%s is not a valid date."
+msgstr ""
+
+#. translators: %s: field label.
+#: src/Frontend/Form.php:462
+#, php-format
+msgid "%s has an invalid value."
+msgstr ""
+
+#: src/Frontend/QuotePage.php:130
+msgid "Quote Page"
+msgstr ""
+
+#: src/Frontend/QuotePage.php:151 src/Frontend/QuotePage.php:184 src/Frontend/QuotePage.php:197
+msgid "Your session has expired. Please try again."
+msgstr ""
+
+#: src/Frontend/QuotePage.php:224
+msgid "Quote list updated."
+msgstr ""
+
+#: src/Frontend/QuotePage.php:238
+msgid "Your session has expired. Please review your details and submit again."
+msgstr ""
+
+#: src/Frontend/QuotePage.php:244
+msgid "Please log in to request a quote."
+msgstr ""
+
+#: src/Frontend/QuotePage.php:249 src/Quote/QuoteFactory.php:30
+msgid "Your quote list is empty."
+msgstr ""
+
+#: src/Frontend/QuotePage.php:256
+msgid "You have sent too many requests. Please try again later."
+msgstr ""
+
+#: src/Frontend/QuotePage.php:562 templates/emails/quote-items.php:88 templates/quote/basket.php:35 templates/quote/basket.php:68
+msgid "Product"
+msgstr ""
+
+#. translators: %s: product name.
+#: src/Frontend/QuotePage.php:564
+#, php-format
+msgid "“%s” has been added to your quote."
+msgstr ""
+
+#: src/Install.php:212
+msgctxt "Page title"
+msgid "View Quote"
+msgstr ""
+
+#: src/Install.php:213
+msgctxt "Page slug"
+msgid "view-quote"
+msgstr ""
+
+#. translators: %s: minimum WooCommerce version.
+#: src/Plugin.php:102
+#, php-format
+msgid "BrainlessITC Request Product Quote requires WooCommerce %s or newer to be installed and active."
+msgstr ""
+
+#: src/Privacy.php:98
+msgid "Quote number"
+msgstr ""
+
+#: src/Privacy.php:114
+msgid "IP address"
+msgstr ""
+
+#: src/Privacy.php:170
+msgid "Personal data removed on request."
+msgstr ""
+
+#: src/Privacy.php:188
+msgid "When you request a quote we collect the details you enter in the quote form (such as your name, email address, phone number, company and message), the products you are interested in and your IP address. We use this information to respond to your request and to protect the form against abuse. Quote requests are kept as part of our business records."
+msgstr ""
+
+#: src/Products.php:402
+msgid "This product can only be requested for a quote."
+msgstr ""
+
+#: src/Quote/QuoteFactory.php:101
+msgid "Quote request submitted by the customer."
+msgstr ""
+
+#: src/Quote/QuoteRepository.php:195 src/Quote/QuoteRepository.php:202
+msgid "Could not save the quote."
+msgstr ""
+
+#. translators: 1: old status, 2: new status.
+#: src/Quote/QuoteRepository.php:509
+#, php-format
+msgid "Status changed from %1$s to %2$s."
+msgstr ""
+
+#: src/Quote/Statuses.php:26
+msgctxt "Quote status"
+msgid "New"
+msgstr ""
+
+#: src/Quote/Statuses.php:30
+msgctxt "Quote status"
+msgid "In review"
+msgstr ""
+
+#: src/Quote/Statuses.php:34
+msgctxt "Quote status"
+msgid "Replied"
+msgstr ""
+
+#: src/Quote/Statuses.php:38
+msgctxt "Quote status"
+msgid "Accepted"
+msgstr ""
+
+#: src/Quote/Statuses.php:42
+msgctxt "Quote status"
+msgid "Rejected"
+msgstr ""
+
+#: src/Quote/Statuses.php:46
+msgctxt "Quote status"
+msgid "Closed"
+msgstr ""
+
+#: src/Settings.php:48
+msgid "Thank you! We have received your quote request and will get back to you shortly."
+msgstr ""
+
+#: src/Settings.php:54
+msgid "View quote"
+msgstr ""
+
+#: src/Settings.php:66
+msgid "I have read and agree to the website [privacy_policy]."
+msgstr ""
+
+#: src/Settings.php:152
+msgid "— Select a page —"
+msgstr ""
+
+#: src/Settings.php:159
+msgid "General"
+msgstr ""
+
+#: src/Settings.php:162 src/Settings.php:167
+msgid "Quote page"
+msgstr ""
+
+#: src/Settings.php:168
+msgid "Page that shows the quote list and request form. It must contain the \"Request a Quote\" block or the [blraq_quote] shortcode."
+msgstr ""
+
+#: src/Settings.php:175
+msgid "After adding a product"
+msgstr ""
+
+#: src/Settings.php:177
+msgid "Stay on the page and show a \"View quote\" link"
+msgstr ""
+
+#: src/Settings.php:178
+msgid "Go to the quote page"
+msgstr ""
+
+#: src/Settings.php:184
+msgid "Guest requests"
+msgstr ""
+
+#: src/Settings.php:185
+msgid "Allow visitors who are not logged in to request a quote."
+msgstr ""
+
+#: src/Settings.php:190
+msgid "Show prices"
+msgstr ""
+
+#: src/Settings.php:191
+msgid "Show product prices and the estimated total on the quote page and in customer emails (products with hidden prices are never shown)."
+msgstr ""
+
+#: src/Settings.php:196
+msgid "Confirmation message"
+msgstr ""
+
+#: src/Settings.php:197
+msgid "Shown after a request has been sent."
+msgstr ""
+
+#: src/Settings.php:204
+msgid "Products & Buttons"
+msgstr ""
+
+#: src/Settings.php:207
+msgid "Where to show the quote button"
+msgstr ""
+
+#: src/Settings.php:212
+msgid "Enable quotes for"
+msgstr ""
+
+#: src/Settings.php:214
+msgid "All products"
+msgstr ""
+
+#: src/Settings.php:215
+msgid "Only products where quotes are enabled individually"
+msgstr ""
+
+#: src/Settings.php:217
+msgid "Individual products can override this in Product data > Request a Quote."
+msgstr ""
+
+#: src/Settings.php:222
+msgid "Product pages"
+msgstr ""
+
+#: src/Settings.php:223
+msgid "Show the button on single product pages."
+msgstr ""
+
+#: src/Settings.php:228
+msgid "Shop & category pages"
+msgstr ""
+
+#: src/Settings.php:229
+msgid "Show the button in product lists (shop, categories, product blocks)."
+msgstr ""
+
+#: src/Settings.php:234
+msgid "Catalog mode"
+msgstr ""
+
+#: src/Settings.php:239
+msgid "Hide prices"
+msgstr ""
+
+#: src/Settings.php:240
+msgid "Hide prices of quote-enabled products."
+msgstr ""
+
+#: src/Settings.php:245
+msgid "Price replacement text"
+msgstr ""
+
+#: src/Settings.php:246
+msgid "e.g. Price on request"
+msgstr ""
+
+#: src/Settings.php:247
+msgid "Optional text shown instead of a hidden price."
+msgstr ""
+
+#: src/Settings.php:253
+msgid "Remove the Add to cart button of quote-enabled products and block adding them to the cart."
+msgstr ""
+
+#: src/Settings.php:258
+msgid "Button"
+msgstr ""
+
+#: src/Settings.php:263
+msgid "Button text"
+msgstr ""
+
+#: src/Settings.php:268
+msgid "\"View quote\" link text"
+msgstr ""
+
+#: src/Settings.php:273
+msgid "Button style"
+msgstr ""
+
+#: src/Settings.php:275
+msgid "Use theme button style"
+msgstr ""
+
+#: src/Settings.php:276
+msgid "Custom colors"
+msgstr ""
+
+#: src/Settings.php:282
+msgid "Background"
+msgstr ""
+
+#: src/Settings.php:287
+msgid "Text color"
+msgstr ""
+
+#: src/Settings.php:292
+msgid "Hover background"
+msgstr ""
+
+#: src/Settings.php:297
+msgid "Hover text color"
+msgstr ""
+
+#: src/Settings.php:304
+msgid "Request Form"
+msgstr ""
+
+#: src/Settings.php:307
+msgid "Form fields"
+msgstr ""
+
+#: src/Settings.php:319
+msgid "Privacy & spam protection"
+msgstr ""
+
+#: src/Settings.php:324
+msgid "Privacy checkbox"
+msgstr ""
+
+#: src/Settings.php:325
+msgid "Require customers to accept the privacy policy."
+msgstr ""
+
+#: src/Settings.php:330
+msgid "Privacy checkbox text"
+msgstr ""
+
+#: src/Settings.php:331
+msgid "Use [privacy_policy] to link to your privacy policy page (Settings > Privacy)."
+msgstr ""
+
+#: src/Settings.php:336
+msgid "Requests per hour"
+msgstr ""
+
+#: src/Settings.php:337
+msgid "Maximum requests one visitor (IP address) can send per hour. 0 disables the limit. A hidden honeypot field and a submit-time check are always active."
+msgstr ""
+
+#: src/Settings.php:346
+msgid "Advanced"
+msgstr ""
+
+#: src/Settings.php:349
+msgid "Data"
+msgstr ""
+
+#: src/Settings.php:354
+msgid "Remove data on uninstall"
+msgstr ""
+
+#: src/Settings.php:355
+msgid "Permanently delete all quotes and settings when the plugin is deleted. Leave unchecked to keep your data (recommended when upgrading or reinstalling)."
+msgstr ""
+
+#. translators: 1: customer name, 2: quote number.
+#: templates/emails/admin-new-quote.php:28 templates/emails/plain/admin-new-quote.php:22
+#, php-format
+msgid "%1$s has requested a quote (#%2$s):"
+msgstr ""
+
+#: templates/emails/admin-new-quote.php:50
+msgid "View and manage this quote request"
+msgstr ""
+
+#. translators: %s: customer first name.
+#: templates/emails/customer-quote-received.php:27 templates/emails/customer-quote-reply.php:28 templates/emails/plain/customer-quote-received.php:24 templates/emails/plain/customer-quote-reply.php:25
+#, php-format
+msgid "Hi %s,"
+msgstr ""
+
+#. translators: %s: customer first name.
+#: templates/emails/customer-quote-received.php:27 templates/emails/customer-quote-reply.php:28 templates/emails/plain/customer-quote-received.php:24 templates/emails/plain/customer-quote-reply.php:25
+msgid "Hi there,"
+msgstr ""
+
+#. translators: %s: quote number.
+#: templates/emails/customer-quote-received.php:33 templates/emails/plain/customer-quote-received.php:26
+#, php-format
+msgid "We have received your quote request #%s. Here is a summary:"
+msgstr ""
+
+#. translators: %s: quote number.
+#: templates/emails/customer-quote-reply.php:35 templates/emails/plain/customer-quote-reply.php:30
+#, php-format
+msgid "Your quote request #%s"
+msgstr ""
+
+#: templates/emails/plain/quote-items.php:43 templates/emails/quote-items.php:112 templates/quote/basket.php:78
+msgid "SKU:"
+msgstr ""
+
+#: templates/emails/plain/quote-items.php:52 templates/emails/quote-items.php:72 templates/quote/basket.php:127 templates/quote/basket.php:128
+msgid "Estimated total"
+msgstr ""
+
+#: templates/emails/quote-items.php:89 templates/quote/basket.php:39 templates/quote/basket.php:94
+msgid "Quantity"
+msgstr ""
+
+#: templates/emails/quote-items.php:91 templates/quote/basket.php:37 templates/quote/basket.php:90
+msgid "Price"
+msgstr ""
+
+#: templates/emails/quote-items.php:92 templates/quote/basket.php:41 templates/quote/basket.php:114
+msgid "Subtotal"
+msgstr ""
+
+#: templates/quote/basket.php:34
+msgid "Image"
+msgstr ""
+
+#: templates/quote/basket.php:43
+msgid "Remove item"
+msgstr ""
+
+#. translators: %s: product name.
+#: templates/quote/basket.php:119
+#, php-format
+msgid "Remove %s from quote"
+msgstr ""
+
+#: templates/quote/basket.php:134 templates/quote/received.php:50
+msgid "Continue shopping"
+msgstr ""
+
+#: templates/quote/basket.php:136
+msgid "Update quote list"
+msgstr ""
+
+#: templates/quote/basket.php:139
+msgid "Prices are indicative. Your final price will be confirmed in our quote."
+msgstr ""
+
+#: templates/quote/empty.php:16
+msgid "Your quote list is currently empty."
+msgstr ""
+
+#: templates/quote/empty.php:18
+msgid "Browse products"
+msgstr ""
+
+#: templates/quote/form.php:20
+msgid "Your details"
+msgstr ""
+
+#: templates/quote/form.php:34
+msgid "Send quote request"
+msgstr ""
+
+#: templates/quote/login-required.php:18
+msgid "Please log in to send your quote request."
+msgstr ""
+
+#: templates/quote/login-required.php:19
+msgid "Log in"
+msgstr ""
+
+#: templates/quote/received.php:23
+msgid "Quote request number:"
+msgstr ""
+
+#: templates/quote/received.php:25
+msgid "Date:"
+msgstr ""
+
+#: templates/quote/received.php:27
+msgid "Email:"
+msgstr ""
+
+#. Plugin Name of the plugin
+#: brainlessitc-request-product-quote-for-woocommerce.php
+msgid "BrainlessITC Request Product Quote for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: brainlessitc-request-product-quote-for-woocommerce.php
+msgid "https://brainlessitc.github.io/wpplugins/"
+msgstr ""
+
+#. Description of the plugin
+#: brainlessitc-request-product-quote-for-woocommerce.php
+msgid "Let customers add products to a quote list and send you a quote request instead of (or alongside) buying. Hide prices and Add to Cart buttons, manage requests and reply from your dashboard."
+msgstr ""
+
+#. Author of the plugin
+#: brainlessitc-request-product-quote-for-woocommerce.php
+msgid "BrainlessITC"
+msgstr ""
+
+#. Author URI of the plugin
+#: brainlessitc-request-product-quote-for-woocommerce.php
+msgid "https://brainlessitc.github.io/"
+msgstr ""
+
